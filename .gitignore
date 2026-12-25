@@ -1,0 +1,24 @@
+# Downloaded/generated binaries & VM images (recreated automatically by Setup.bat)
+qemu/
+images/
+disks/
+tools/
+downloads/
+tmp_verify/
+
+# Large binary safety net
+*.iso
+*.img
+*.sfs
+*.qcow2
+*.exe
+*.dll
+*.ppm
+*.log
+*.err
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
